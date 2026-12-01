@@ -17,4 +17,4 @@ export type VolumeConnectResult = {
     connection?: MobilettoConnection;
     error?: Error | unknown;
 };
-export declare const connectVolume: <T extends unknown>(volume: T) => Promise<VolumeConnectResult>;
+export declare const connectVolume: <T extends VolumeType>(volume: T) => Promise<VolumeConnectResult>;
